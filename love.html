@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Sweetie 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="love-page">
+<div class="overlay">
+
+  <div class="letter">
+    <h1>Heyy My Sweetie 💕</h1>
+    <p id="letterText"></p>
+
+    <div class="signature">
+      Forever yours,<br>
+      Daksh 💖
+    </div>
+  </div>
+
+  <div class="photos hidden" id="photoSection">
+    <img src="chibi1.jpg">
+    <img src="chibi2.jpg">
+    <img src="chibi3.jpg">
+    <img src="chibi4.jpg">
+    <img src="chibi5.jpg">
+    <img src="chibi6.jpg">
+    <img src="chibi7.jpg">
+  </div>
+
+  <div class="heartbeat hidden" id="loveBeat">
+    ❤️ I Love You, Bharvi ❤️
+  </div>
+
+  <div class="section hidden" id="reasons">
+    <h2>Reasons I Love You 💕</h2>
+    <ul>
+      <li>You understand me without words</li>
+      <li>You stay even when things are hard</li>
+      <li>Your smile feels like home</li>
+      <li>You are my Bachchaa 💖</li>
+    </ul>
+  </div>
+
+  <div class="section hidden" id="promise">
+    <h2>My Promise 🤍</h2>
+    <p>I promise to choose us, always.</p>
+  </div>
+
+</div>
+
+<script>
+const letter = `
+While writing this letter, I am thinking about you.
+Even when we are not talking, a part of me still sits with you,
+holding your hand and giving you a warm hug.
+
+I want our bond and connection to be double strong,
+so we never have to face such moments again.
+`;
+
+let i = 0;
+function typeLetter() {
+  if (i < letter.length) {
+    document.getElementById("letterText").innerHTML += letter.charAt(i++);
+    setTimeout(typeLetter, 40);
+  } else {
+    document.getElementById("photoSection").classList.remove("hidden");
+    setTimeout(() => document.getElementById("loveBeat").classList.remove("hidden"), 1200);
+    setTimeout(() => document.getElementById("reasons").classList.remove("hidden"), 2400);
+    setTimeout(() => document.getElementById("promise").classList.remove("hidden"), 3600);
+  }
+}
+typeLetter();
+</script>
+
+</body>
+</html>
